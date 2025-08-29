@@ -141,25 +141,6 @@ vercel --prod
    - Start Command: `npm start`
    - Environment: Node
 
-### 4. Heroku Deployment
-
-1. **Install Heroku CLI and login:**
-```bash
-heroku login
-```
-
-2. **Create Heroku app:**
-```bash
-heroku create your-app-name
-```
-
-3. **Deploy:**
-```bash
-git add .
-git commit -m "Deploy BFHL API"
-git push heroku main
-```
-
 ## 🧪 Testing
 
 ### Manual Testing with curl:
@@ -230,11 +211,6 @@ bfhl-api/
 - ✅ Error handling implemented
 - ✅ Code pushed to public GitHub repository
 
-## 🔗 Form Submission
-
-After deployment, submit your API endpoint URL (with `/bfhl` route) at:
-**https://forms.office.com/r/ZeVpUYp3zV**
-
 ## 📞 Support
 
 If you encounter any issues:
@@ -244,5 +220,3 @@ If you encounter any issues:
 4. Test locally before deploying
 
 ---
-
-**Good luck with your submission! 🎯**
